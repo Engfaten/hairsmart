@@ -1,0 +1,370 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*{
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html{
+font-size: 10px;
+scroll-behavior: smooth;
+}
+/*نوع الخط ولون الخلفية */
+body{
+  font-family:"Playfair Display", serif;
+  background: #d5ded8;
+}
+/*حجم ولون الكالم الكبير */
+h1{
+font-size: 5.5rem;
+margin-bottom: 1rem;
+color: #56704d;
+}
+h3{
+  font-size: 2.5rem;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+  color: #dfdfdfce;
+  }
+  p{
+  font-size: 1.6rem;
+  color: #2D551C;
+  line-height: 2;
+  }
+
+  .nav-container {
+  background: #6B7F63;
+  color: #CDDED1;
+  }
+  nav{
+    width: 90%;
+    margin: 0 auto;
+    max-width: 1366px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 10vh;
+    font-size: 1.6rem;
+    gap: 20px;
+    }
+    /* اللوقو */
+    nav.logo{
+    font-family:"Playfair Display", serif;
+    font-weight: bold;
+    color: #CDDED1;
+    flex: 3;
+    }
+    /*برمجة الروابط بالمستطيل */
+    nav ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: flex-end;
+    flex: 1;
+    gap: 20px;
+    }
+    nav ul li a {
+      color: #CDDED1;
+      text-decoration: none;
+      }
+      nav ul li a:hover {
+      color: #093a09;
+      }
+   
+      .hero{
+      height: 90vh;
+      position: relative;
+      }
+      .hero {
+        height: 90vh;
+        position: relative;
+        background-image: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.4) 0%,
+        rgba(0, 0, 0, 0.4) 20%
+        ),
+        url("./images/background.jpg");
+        background-size: cover;
+        background-position: center; 
+        background-repeat: no-repeat; 
+        }
+        .content {
+        width: 90%;
+        max-width: 1366px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        height: 90vh;
+        }
+
+        h1 span{
+        color:#dfdfdfce
+        }
+        h3 span {
+          color: #2d531c;
+          }
+          #qualities {
+            width: 90%;
+            max-width: 1366px;
+            margin: 1rem auto; /* تقليل المسافة هنا إذا لزم الأمر */
+            height: 100%;
+            min-height: 50vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+                  
+        .qualities-container {
+            display: flex;
+            justify-content: space-between;
+            grid-gap: 0.5rem; /* تقليل المسافة بين المربعات */
+            padding-top: 1rem; /* تقليل المسافة بين العنوان والمربعات */
+        }
+                  
+        .quality {
+            background: #b3c4adf5;
+            padding: 5.5rem 0; /* تقليل الحشو داخل المربعات */
+            width: 32%;
+        }
+          
+          .quality p {
+            text-align: center;
+            width: 70%;
+            margin: 1rem auto;
+            font-size: 2rem;
+            line-height:1.5;
+          }
+          .quality h3 {
+            color: rgb(229, 234, 228);
+            font-size: 2rem;
+            margin-bottom: 0;
+          }
+          h2 {
+            color: black;
+            font-size: 4rem;
+            margin-bottom: 0.5rem;
+          }
+          .header-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+        
+          i {
+            color: #0f4714;
+            font-size: 2.4rem;
+            margin-right: 1rem;
+            opacity: 0.7;
+          }
+/*برمجة النموذج للتصفية */
+#filter-form {
+    width: 100%;
+    max-width: 1200px;
+    background-color: #b3c4ad; /* خلفية خضراء قريبة من درجات الموقع */
+    padding: 3.5rem;
+    margin: 5rem auto;
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* إضافة ظل خفيف للنموذج */
+    text-align: center;
+}
+
+#filter-form label {
+    display: block;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+#filter-form select,
+#filter-form input[type="text"],
+#filter-form input[type="file"],
+#filter-form textarea {
+    width: 100%;
+    padding: 1.2rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    transition: border-color 0.3s ease;
+    text-align: center;
+}
+
+#filter-form select:focus,
+#filter-form input[type="text"]:focus,
+#filter-form input[type="file"]:focus,
+#filter-form textarea:focus {
+    border-color:#748d77 ;
+}
+
+#filter-form input[type="checkbox"] {
+    margin-right: 0.5rem;
+    transform: scale(2); /* تكبير حجم صندوق الاختيار */
+    text-align: center;
+}
+
+#filter-form button {
+    width: 100%;
+    padding: 1.5rem;
+    background-color: #56704d;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+
+#filter-form button:hover {
+    background-color: #748d77;
+}
+
+
+  /*برمجة الصفحة الرابعه*/
+ /* Contact us */
+
+ .contact-us {
+  width: 85%;
+  max-width: 800px;
+  background-color: #d5ded8;
+  margin: 3.5rem auto;
+  padding: 1.5rem;
+  text-align: center;
+
+}
+
+.contact-us h5 {
+  font-size: 3.5rem;
+  color: #000000;
+  margin-bottom: 1.5rem;
+}
+
+.contact-us label {
+  display: block;
+  font-size: 1.8rem;
+  color: #000000;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+.contact-us input[type="text"],
+.contact-us textarea {
+  width: 100%;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.contact-us input[type="text"]:focus,
+.contact-us textarea:focus {
+  border-color: #d5ded8;
+}
+
+.contact-us button.btn {
+  padding: 1rem 2rem;
+  background-color: #56704d;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-us button.btn:hover {
+  background-color: #748d77;
+}
+  footer{
+ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 5vh;
+  
+
+  }
+  footer p {
+    color: #56704d;
+  }
+  @keyframes herobg {
+    from {
+      transform: scale(1.2);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+  
+  /* Responsive Design */
+  
+  @media (max-width: 1400px) {
+    .hero .content {
+      align-items: left ;
+      text-align: left;
+    }
+    .hero h4 {
+      width: 100%;
+    }
+  
+    .hero::after {
+      animation: none;
+    }
+  }
+  @media (max-width: 1042px) {
+    html {
+      font-size: 10px;
+    }
+  
+    nav ul {
+      flex-direction: column;
+    }
+    nav ul li {
+      margin: 0.5rem 0;
+    }
+  
+    .qualities-container {
+      flex-wrap: wrap;
+    }
+    .quality {
+      width: 100%;
+    }
+  }
+  
+  @media (max-width: 752px) {
+    html {
+      font-size: 8px;
+    }
+  
+    .about-us img {
+      display: none;
+    }
+    .about-content {
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+  }
+  
+  @media (min-width: 1400px) {
+    input,
+    textarea {
+      width: 40%;
+    }
+  }
+  .content p {
+  margin: 0 0 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #202f07;
+}
+
+/* إزالة الحد عن آخر فقرة */
+.content p:last-child { border-bottom: none; }
